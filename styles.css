@@ -161,9 +161,14 @@ li {
 
 .notice {
   padding: 1rem 1.1rem;
+  color: var(--ink);
   background: color-mix(in srgb, var(--accent) 8%, var(--card));
   border-left: 4px solid var(--accent);
   border-radius: 4px 12px 12px 4px;
+}
+
+.notice a {
+  color: var(--accent);
 }
 
 .policy-section {
